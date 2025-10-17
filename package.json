@@ -1,0 +1,46 @@
+{
+  "name": "gigflow-matcher",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prisma": "prisma",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate",
+    "prisma:seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.19.1",
+    "@auth/prisma-adapter": "^1.7.3",
+    "@tanstack/react-query": "^5.51.8",
+    "autoprefixer": "^10.4.20",
+    "bcryptjs": "^2.4.3",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.2.10",
+    "lucide-react": "^0.439.0",
+    "next": "15.0.0-canary.43",
+    "next-auth": "^5.0.0-beta.18",
+    "postcss": "^8.4.47",
+    "react": "19.0.0-rc-668f6633-20241018",
+    "react-dom": "19.0.0-rc-668f6633-20241018",
+    "react-icons": "^5.2.1",
+    "tailwindcss": "^3.4.13",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.5.4",
+    "@types/react": "19.0.0-rc.1",
+    "@types/react-dom": "19.0.0-rc.1",
+    "eslint": "^9.10.0",
+    "eslint-config-next": "^15.0.0-canary.43",
+    "prisma": "^5.19.1",
+    "tailwind-merge": "^2.5.1",
+    "tailwindcss-animate": "^1.0.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.2"
+  }
+}
