@@ -1,0 +1,58 @@
+{
+  "name": "gigflow-matcher",
+  "version": "1.0.0",
+  "description": "An all-in-one platform connecting Whop creators for cross-niche networking and collaboration",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@headlessui/react": "^1.7.17",
+    "@heroicons/react": "^2.0.18",
+    "@whop/sdk": "^1.0.0",
+    "date-fns": "^2.30.0",
+    "framer-motion": "^10.16.16",
+    "lucide-react": "^0.294.0",
+    "next": "15.5.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.8.0",
+    "socket.io-client": "^4.7.4"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^2.1.4",
+    "@tailwindcss/postcss": "^0.0.2",
+    "@types/node": "^20.10.5",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "15.5.6",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "whop",
+    "creators",
+    "collaboration",
+    "matching",
+    "fairness",
+    "equity",
+    "networking",
+    "revenue-sharing"
+  ],
+  "author": "GigFlow Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gigflow/matcher.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gigflow/matcher/issues"
+  },
+  "homepage": "https://gigflow.com"
+}
